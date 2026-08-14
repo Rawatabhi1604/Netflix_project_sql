@@ -41,5 +41,5 @@ PostgreSQL. Some queries use window functions (LAG, FIRST_VALUE), array/string s
 
 ## Files
 
-(https://github.com/Rawatabhi1604/Netflix_project_sql/blob/main/Netflix_Analysis_Project.sql) - everything: table creation, data cleaning, and all the queries
+https://github.com/Rawatabhi1604/Netflix_project_sql/blob/main/Netflix_Analysis_Project.sql - everything: table creation, data cleaning, and all the queries
 
